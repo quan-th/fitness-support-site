@@ -14,7 +14,7 @@
 
 <main class="wrap doc">
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: October 17, 2026</p>
+  <p class="muted">Last updated: December 18, 2026</p>
 
   <p>This policy explains what information the Fitness &amp; Nutrition mobile app for Android and iOS ("the app", "we", "us") collects, how it is used, who processes it, and the choices and rights you have.</p>
 
@@ -28,9 +28,14 @@
     <li><strong>Logs you keep in the app:</strong> meals, workouts, water intake and progress entries.</li>
     <li><strong>Health data (optional, only with your permission):</strong> activity data read from Apple Health on iOS or Health Connect on Android. See section 4.</li>
     <li><strong>Sign-in sessions:</strong> the model name of each device you sign in on (for example "Galaxy Note 9"), so you can see and sign out your devices in the app.</li>
+    <li><strong>Friends features (only if you use them):</strong> your display name, friend code, the badges you choose to show, your friends and friend requests, the groups you join and your part in their goals, and weekly totals (steps, distance, sets, repetitions and weight lifted) for the friends leaderboard. See section 5.</li>
+    <li><strong>Chat messages:</strong> messages you send to friends and groups, while they wait to be delivered. See section 5.</li>
+    <li><strong>Approximate location (optional, only if you turn on "Find friends nearby"):</strong> a rough area around you. See section 5.</li>
+    <li><strong>Notification token:</strong> an identifier for your device's push notifications, so we can tell you about chat messages, friend requests and group reminders.</li>
+    <li><strong>Reports you send:</strong> when you report a person or a chat, the report and the messages you chose to include.</li>
     <li><strong>Crash and error reports:</strong> when the app hits an error, it sends a technical report (the error message, a technical stack trace, the operating system — Android or iOS — and the time) to our server so we can fix the problem. Reports do not include your photos or camera images.</li>
   </ul>
-  <p>We do not collect your location, contacts, advertising identifier or browsing history.</p>
+  <p>We do not collect your contacts, advertising identifier or browsing history. We use your location only for "Find friends nearby", as described in section 5.</p>
 
   <h2>3. Camera and photos</h2>
   <ul>
@@ -43,67 +48,80 @@
 
   <h3>Apple Health (iOS)</h3>
   <p>If you choose to connect Apple Health, the app asks for permission to <strong>read</strong> the following data: steps, walking and running distance, active energy burned, exercise minutes, heart rate, and workouts (walks, runs and hikes recorded by other apps or an Apple Watch). The app does not write any data to Apple Health.</p>
-  <p>This data is synced to our server on Amazon Web Services (AWS) and is used only to show your daily activity and to adjust your daily calorie target to your real activity level. Data from Apple Health is not used for advertising or marketing, is not sold, is not used for data mining, and is not shared with third parties except the service providers in section 6 that store it for us. You can revoke access at any time in the Health app (your profile &gt; Apps &gt; Fitness &amp; Nutrition) or in Settings &gt; Privacy &amp; Security &gt; Health.</p>
+  <p>This data is synced to our server on Amazon Web Services (AWS) and is used only to show your daily activity and to adjust your daily calorie target to your real activity level. Data from Apple Health is not used for advertising or marketing, is not sold, is not used for data mining, and is not shared with third parties except the service providers in section 7 that store it for us. You can revoke access at any time in the Health app (your profile &gt; Apps &gt; Fitness &amp; Nutrition) or in Settings &gt; Privacy &amp; Security &gt; Health.</p>
 
   <h3>Health Connect (Android)</h3>
   <p>If you choose to connect Health Connect, the app asks for permission to <strong>read</strong> the following data types: steps, distance, active calories burned, heart rate and exercise sessions. The app does not write any data to Health Connect.</p>
-  <p>This data is synced to our server on AWS and is used only to show your daily activity, count your active minutes and workouts recorded by other apps or wearables, and adjust your daily calorie target to your real activity level. Health Connect data is not used for advertising, is not sold, and is not shared with third parties except the service providers in section 6 that store it for us. You can revoke access at any time in Health Connect or in your device settings.</p>
+  <p>This data is synced to our server on AWS and is used only to show your daily activity, count your active minutes and workouts recorded by other apps or wearables, and adjust your daily calorie target to your real activity level. Health Connect data is not used for advertising, is not sold, and is not shared with third parties except the service providers in section 7 that store it for us. You can revoke access at any time in Health Connect or in your device settings.</p>
   <p>The app's use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/9888170">Health Connect Permissions policy</a>, including the Limited Use requirements.</p>
 
-  <h2>5. How we use your information</h2>
+  <h2>5. Friends, groups, chat and people nearby</h2>
+  <p>These features are optional. Chat and "Find friends nearby" are available to adults only.</p>
+  <ul>
+    <li><strong>What other people see:</strong> your friends see your display name, the badges you choose to show and, if you turn on sharing, your weekly totals on the friends leaderboard. Members of a group you join see your display name and whether you did your part of the group's goal today (for example how many steps or exercises are left); they never see your weight, calories or calorie target. Only your friends and the members of your groups can see you; there is no public profile.</li>
+    <li><strong>Chat:</strong> messages are not stored on our server once they are delivered. A message waits in the recipient's mailbox on our server until their phone receives it, and is then deleted (or after 30 days if it is never received). Your chat history is kept only on the phones in the conversation. Once everyone in a chat uses an up-to-date version of the app, the chat becomes <strong>end-to-end encrypted</strong>: messages are encrypted on the sender's phone and can be read only on the recipients' phones; our server, Google and Apple see only encrypted content. Chats that are not yet end-to-end encrypted travel over encrypted connections, but their text passes through our server and the notification services in section 7. In every chat our server still knows who wrote to whom and when, and the sender's display name is sent with each notification. The app shows whether a chat is end-to-end encrypted.</li>
+    <li><strong>Reports:</strong> if you report someone, the messages you choose to include are sent to us in readable form, even from an end-to-end encrypted chat, so that we can review the report.</li>
+    <li><strong>Find friends nearby:</strong> only when you turn it on, and only while that screen is open, the app reads your position, rounds it on your phone to an area of about 150 m (or a few kilometres if you allow only approximate location) and sends that area, never your exact coordinates. Other people who turned the feature on see only your display name, the badges you show and a distance band (for example "under 500 m"), never your position. Your area is deleted when you turn the feature off; otherwise it stops being shown after 24 hours and is then deleted.</li>
+    <li><strong>Blocking:</strong> you can block anyone; you no longer see their messages, in direct or group chats, they can no longer find you nearby, and they are not told that you blocked them.</li>
+  </ul>
+
+  <h2>6. How we use your information</h2>
   <ul>
     <li>To create and adjust your workout and meal plans.</li>
+    <li>To suggest changes to your calorie target, pace or plan from your logs, weigh-ins and activity. A suggestion changes nothing until you accept it.</li>
+    <li>To run the friends features you choose to use: leaderboard, groups, chat, people nearby and their notifications.</li>
+    <li>To review reports and keep the community safe.</li>
     <li>To show your progress, activity and history.</li>
     <li>To send transactional emails you request, such as password-reset codes.</li>
     <li>To keep the service secure and fix problems.</li>
   </ul>
   <p><strong>No tracking, no ads, no sale of data.</strong> We do not track you across other companies' apps or websites, do not show ads, do not sell or rent your personal data, do not send marketing emails, and do not use any third-party analytics or advertising SDKs.</p>
 
-  <h2>6. Service providers and where data is stored</h2>
+  <h2>7. Service providers and where data is stored</h2>
   <p>We share data only with the following service providers, as needed to run the app, or when required by law:</p>
   <ul>
     <li><strong>Amazon Web Services (AWS):</strong> hosting, database and storage. Your data is stored in the AWS Asia Pacific (Singapore) region.</li>
     <li><strong>Amazon Simple Email Service (SES):</strong> delivery of transactional emails such as password-reset codes.</li>
-    <li><strong>Google:</strong> Sign in with Google, only if you choose it.</li>
-    <li><strong>Apple:</strong> Sign in with Apple, only if you choose it (iOS, where available).</li>
+    <li><strong>Google:</strong> Sign in with Google, only if you choose it; and Firebase Cloud Messaging, which delivers push notifications to Android phones and iPhones.</li>
+    <li><strong>Apple:</strong> Sign in with Apple, only if you choose it (iOS, where available); and the Apple Push Notification service, which delivers notifications to iPhones.</li>
   </ul>
 
-  <h2>7. International transfers</h2>
+  <h2>8. International transfers</h2>
   <p>Our servers are in Singapore. If you use the app from another country, including the European Economic Area (EEA), the United Kingdom or Switzerland, your data is transferred to and processed in Singapore. Where the law requires it, such transfers rely on appropriate safeguards, such as the Standard Contractual Clauses included in our providers' data processing terms.</p>
 
-  <h2>8. Legal bases for processing (EEA/UK users)</h2>
+  <h2>9. Legal bases for processing (EEA/UK users)</h2>
   <ul>
-    <li><strong>Contract:</strong> account, profile and log data, to provide the service you signed up for.</li>
-    <li><strong>Consent:</strong> health data from Apple Health or Health Connect, which you can withdraw at any time by revoking access (see section 4).</li>
-    <li><strong>Legitimate interests:</strong> crash reports and sign-in sessions, to keep the app secure and working.</li>
+    <li><strong>Contract:</strong> account, profile and log data, and the friends, groups and chat features you choose to use, to provide the service you signed up for.</li>
+    <li><strong>Consent:</strong> health data from Apple Health or Health Connect, which you can withdraw at any time by revoking access (see section 4); your location for "Find friends nearby", which you can withdraw by turning the feature off or revoking the location permission; and push notifications, which you can turn off in your device settings.</li>
+    <li><strong>Legitimate interests:</strong> crash reports, sign-in sessions, blocks and reports, to keep the app and its community secure and working.</li>
     <li><strong>Legal obligation:</strong> where we must keep or disclose data by law.</li>
   </ul>
 
-  <h2>9. Your rights</h2>
+  <h2>10. Your rights</h2>
   <p>Depending on where you live, you have the right to access, correct, delete and export (port) your personal data, to object to or restrict its processing, and to withdraw consent at any time. How to use them:</p>
   <ul>
     <li><strong>Access and correct:</strong> view and edit your profile and logs directly in the app.</li>
-    <li><strong>Delete:</strong> delete your account in the app (see section 10).</li>
+    <li><strong>Delete:</strong> delete your account in the app (see section 11).</li>
     <li><strong>Export, object, restrict or any other request:</strong> email <a href="mailto:support@fitness-support.online">support@fitness-support.online</a> from your account's email address. We reply within 30 days.</li>
   </ul>
   <p>You also have the right to lodge a complaint with your local data protection authority.</p>
 
-  <h2>10. Data retention and account deletion</h2>
-  <p>We keep your data while your account is active. You can delete your account and all associated data at any time in the app: <strong>Settings &gt; Delete account</strong>. This permanently deletes your account, profile, goals, plans, logs and synced health data from our server, and the data and progress photos stored on your device. The original data in Apple Health or Health Connect is not affected. You can also request deletion by emailing <a href="mailto:support@fitness-support.online">support@fitness-support.online</a>; we will complete the request within 30 days.</p>
+  <h2>11. Data retention and account deletion</h2>
+  <p>We keep your data while your account is active. You can delete your account and all associated data at any time in the app: <strong>Settings &gt; Delete account</strong>. This permanently deletes your account, profile, goals, plans, logs and synced health data from our server, and the data and progress photos stored on your device. It also removes you from your friends' lists and your groups, deletes your nearby area and the keys of your encrypted chats. Messages you already sent stay on the recipients' phones, and reports that you made or that were made about you are kept as evidence for moderation. The original data in Apple Health or Health Connect is not affected. You can also request deletion by emailing <a href="mailto:support@fitness-support.online">support@fitness-support.online</a>; we will complete the request within 30 days.</p>
 
-  <h2>11. Security</h2>
-  <p>All data is transmitted over encrypted connections (HTTPS), passwords are stored only as salted hashes, data is encrypted at rest on AWS, and access to our systems is restricted. No method of transmission or storage is 100% secure, but we take reasonable measures to protect your information.</p>
+  <h2>12. Security</h2>
+  <p>All data is transmitted over encrypted connections (HTTPS), passwords are stored only as salted hashes, chats can be end-to-end encrypted (section 5), data is encrypted at rest on AWS, and access to our systems is restricted. No method of transmission or storage is 100% secure, but we take reasonable measures to protect your information.</p>
 
-  <h2>12. Age requirement</h2>
+  <h2>13. Age requirement</h2>
   <p>The app is intended for people aged 18 and over. We do not knowingly collect personal data from anyone under 18. If you believe a minor has given us their data, contact us and we will delete it.</p>
 
-  <h2>13. Health disclaimer</h2>
+  <h2>14. Health disclaimer</h2>
   <p>The app provides general fitness and nutrition information. It is not medical advice and is not a substitute for diagnosis or treatment by a qualified professional. Consult a doctor before starting a new exercise or diet program, especially if you have a medical condition, are pregnant, or take medication.</p>
 
-  <h2>14. Changes to this policy</h2>
+  <h2>15. Changes to this policy</h2>
   <p>We may update this policy from time to time. Changes are posted on this page with a new "Last updated" date. If a change materially affects how we use your data, we will also tell you in the app or by email before it takes effect.</p>
 
-  <h2>15. Contact</h2>
+  <h2>16. Contact</h2>
   <p>For any privacy questions or requests, contact Tran Hong Quan at <a href="mailto:support@fitness-support.online">support@fitness-support.online</a>.</p>
 </main>
 
